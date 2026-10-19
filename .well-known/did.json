@@ -1,4 +1,4 @@
- {
+{
       "id": "did:web:rinkalbhojani504.github.io",
       "@context": [
         "https://www.w3.org/ns/did/v1",
@@ -15,7 +15,7 @@
           "id": "did:web:rinkalbhojani504.github.io#key-1",
           "type": "Ed25519VerificationKey2018",
           "controller": "did:web:rinkalbhojani504.github.io",
-          "publicKeyBase58": "C1H5qDGcDYfYRKAWSN1QcA1Y4DCHejNtDajQoshn7uQa"
+          "publicKeyBase58": "AM63bMTKQsqU1fZ4Ya68mK8AS4PLmJsHL91XnfaLruxK"
         }
       ]
     }
