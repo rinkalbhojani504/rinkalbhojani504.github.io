@@ -1,0 +1,75 @@
+{
+  "@context": {
+    "BankGuaranteeCredential": "https://wattle.digital/vocab/bank-guarantee#BankGuaranteeCredential",
+    "guaranteeNumber": "https://wattle.digital/vocab/bank-guarantee#guaranteeNumber",
+    "guaranteeType": "https://wattle.digital/vocab/bank-guarantee#guaranteeType",
+    "applicant": {
+      "@id": "https://wattle.digital/vocab/bank-guarantee#applicant",
+      "@context": {
+        "name": "https://schema.org/name",
+        "registrationNumber": "https://wattle.digital/vocab/bank-guarantee#registrationNumber",
+        "lei": "https://schema.org/leiCode",
+        "type": "https://schema.org/additionalType",
+        "address": {
+          "@id": "https://schema.org/address",
+          "@context": {
+            "streetAddress": "https://schema.org/streetAddress",
+            "addressLocality": "https://schema.org/addressLocality",
+            "addressRegion": "https://schema.org/addressRegion",
+            "postalCode": "https://schema.org/postalCode",
+            "addressCountry": "https://schema.org/addressCountry"
+          }
+        }
+      }
+    },
+    "beneficiary": {
+      "@id": "https://wattle.digital/vocab/bank-guarantee#beneficiary",
+      "@context": {
+        "name": "https://schema.org/name",
+        "lei": "https://schema.org/leiCode",
+        "type": "https://schema.org/additionalType",
+        "address": {
+          "@id": "https://schema.org/address",
+          "@context": {
+            "streetAddress": "https://schema.org/streetAddress",
+            "addressLocality": "https://schema.org/addressLocality",
+            "addressRegion": "https://schema.org/addressRegion",
+            "postalCode": "https://schema.org/postalCode",
+            "addressCountry": "https://schema.org/addressCountry"
+          }
+        }
+      }
+    },
+    "guaranteeAmount": {
+      "@id": "https://wattle.digital/vocab/bank-guarantee#guaranteeAmount",
+      "@context": {
+        "value": "https://schema.org/value",
+        "currency": "https://schema.org/priceCurrency"
+      }
+    },
+    "underlyingContract": "https://wattle.digital/vocab/bank-guarantee#underlyingContract",
+    "underlyingContractRef": "https://wattle.digital/vocab/bank-guarantee#underlyingContractRef",
+    "governingRules": "https://wattle.digital/vocab/bank-guarantee#governingRules",
+    "amount": "https://schema.org/value",
+    "currency": "https://schema.org/priceCurrency",
+    "advisingBank": {
+      "@id": "https://wattle.digital/vocab/bank-guarantee#advisingBank",
+      "@context": {
+        "name": "https://schema.org/name",
+        "bic": "https://wattle.digital/vocab/bank-guarantee#bic"
+      }
+    },
+    "expiryDate": {
+      "@id": "https://wattle.digital/vocab/bank-guarantee#expiryDate",
+      "@type": "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "claimExpiryDate": {
+      "@id": "https://wattle.digital/vocab/bank-guarantee#claimExpiryDate",
+      "@type": "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "issueDate": {
+      "@id": "https://schema.org/dateIssued",
+      "@type": "http://www.w3.org/2001/XMLSchema#date"
+    }
+  }
+}
